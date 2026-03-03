@@ -1,0 +1,1 @@
+ [PRINT_SCREEN]  [CTRL_L] \x03 [CTRL_L] \x16 bu dedigini yap. [BACKSPACE]  ve  [CTRL_L] \x16 [CTRL_L] \x1a [CTRL_L]  [CTRL_L]  [CTRL_L]  [CTRL_L]  [CTRL_L]  [CTRL_L]  [PRINT_SCREEN]  [CTRL_L] \x16boyle yaptım adlarını

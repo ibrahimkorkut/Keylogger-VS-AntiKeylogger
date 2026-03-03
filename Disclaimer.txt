@@ -1,0 +1,7 @@
+⚠️ Warning
+
+This tool is provided for educational and laboratory testing purposes only.
+
+Use it only in a controlled environment that you own or have explicit permission to test.
+
+The author assumes no liability for misuse or damage caused by this project.
